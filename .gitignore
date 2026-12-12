@@ -1,0 +1,15 @@
+*.exe
+*.res
+*.exp
+*.obj
+*.lib
+*.pdb
+*.csv
+*.part
+.vs/
+__pycache__/
+Qwen*/
+checks.txt
+frame.txt
+frame.rgb
+school.txt
